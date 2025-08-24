@@ -6,6 +6,7 @@
     <RootNamespace>CAI___Ejercicios___Guia_1</RootNamespace>
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>
+	  <StartupObject>CAI___Ejercicios___Guia_1.Ejercicios</StartupObject>
   </PropertyGroup>
 
 </Project>
